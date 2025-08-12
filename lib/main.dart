@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'navigation/main_navigation.dart';
+
 void main() {
   runApp(const MyApp());
 }
@@ -10,9 +12,16 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(),
-      home: Scaffold(),
+      debugShowCheckedModeBanner: false,
+      title: 'UI Instagram',
+      theme: ThemeData(
+        appBarTheme: AppBarTheme(color: Colors.black),
+        scaffoldBackgroundColor: Colors.black,
+        bottomNavigationBarTheme: BottomNavigationBarThemeData(
+          backgroundColor: Colors.black,
+        ),
+      ),
+      home: MainNavigation(),
     );
   }
 }
